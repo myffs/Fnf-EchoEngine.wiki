@@ -1,5 +1,7 @@
 # Working for this engine
 
+befor joining or team,you must read this!!
+
 > this is for some extra rules due to many ppl joining the discord server randomly with saying were they came from or what their role is
 
 ## requirements
