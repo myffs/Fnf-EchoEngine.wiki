@@ -12,4 +12,6 @@ befor joining or team,you must read this!!
 
 3. Actually make GOOD FEATURES
 
-- [x] I will follow these rules to get my username added to 'credits'
+- [x] I will follow these rules to be a part of the team
+
+once you've finished following these rules,you will recive a credits icon,and be added to the readme
